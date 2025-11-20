@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <!-- font awesome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Header Section -->
+      <div class="header">
+        <div class="left-header">
+          <div class="header-icon">
+            <i class="fas fa-box-open icon-big"></i>
+          </div>
+          <div class="logo-container">
+            <h2>Order Management</h2>
+            <p>Track and manage your orders efficiently</p>
+          </div>
+        </div>
+
+        <div class="right-header">
+          <div class="filter-container">
+            <i class="fas fa-filter"></i>
+            <span>Filter</span>
+          </div>
+          <button class="new-order-btn">
+            <i class="fas fa-plus"></i> New Order
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Content Section -->
+      <div class="main-section">
+        <div class="order-section">
+          <div class="order-title">
+            <div class="all-order">
+              <h2>Orders</h2>
+              <p>5 Total Orders</p>
+            </div>
+            <div class="search-options">
+              <ul>
+                <li class="active">All</li>
+                <li>Pending</li>
+                <li>In Transit</li>
+                <li>Delivered</li>
+                <li>Cancelled</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Order Card List -->
+          <div class="card-container">
+            <div class="order-card">
+              <div class="card-body">
+                <div class="left-card-info">
+                  <div class="icon-mid">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </div>
+
+                  <div class="order-info">
+                    <div class="order-id">
+                      <h3 class="oid">Order ID: #12345</h3>
+                      <div class="shipping-status">
+                        <i class="fa-solid fa-clock"></i>
+                        <span> In Transit </span>
+                      </div>
+                    </div>
+                    <div class="buyer-info">
+                      <p class="name">Name: John Doe</p>
+                      <p class="email">Email: john.doe@example.com</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="right-card-info">
+                  <div class="order-amount">
+                    <h3>$250.00</h3>
+                    <p>Paid</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="left-footer">
+                  <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>2 hours ago</span>
+                  </div>
+
+                  <div class="tracking-id">
+                    <i class="fa-solid fa-truck"></i>
+                    <span> TRK67873284</span>
+                  </div>
+                </div>
+
+                <div class="right-footer">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-card">
+              <div class="card-body">
+                <div class="left-card-info">
+                  <div class="icon-mid">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </div>
+
+                  <div class="order-info">
+                    <div class="order-id">
+                      <h3 class="oid">Order ID: #12346</h3>
+                      <div class="shipping-status pend">
+                        <i class="fa-solid fa-clock pending"></i>
+                        <span class="pending"> Pending </span>
+                      </div>
+                    </div>
+                    <div class="buyer-info">
+                      <p class="name">Name: Michael Smith</p>
+                      <p class="email">Email: michael.smith@example.com</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="right-card-info">
+                  <div class="order-amount">
+                    <h3>$550.00</h3>
+                    <p>Pay on Delivery</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="left-footer">
+                  <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>3 days ago</span>
+                  </div>
+
+                  <!-- <div class="tracking-id">
+                    <i class="fa-solid fa-truck"></i>
+                    <span> TRK67373584</span> -->
+                </div>
+
+                <div class="right-footer">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-card">
+              <div class="card-body">
+                <div class="left-card-info">
+                  <div class="icon-mid">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </div>
+
+                  <div class="order-info">
+                    <div class="order-id">
+                      <h3 class="oid">Order ID: #12345</h3>
+                      <div class="shipping-status">
+                        <i class="fa-solid fa-clock"></i>
+                        <span> Shipped </span>
+                      </div>
+                    </div>
+                    <div class="buyer-info">
+                      <p class="name">Name: Emily Williams</p>
+                      <p class="email">Email: emily.williams@example.com</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="right-card-info">
+                  <div class="order-amount">
+                    <h3>$180.00</h3>
+                    <p>Paid</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="left-footer">
+                  <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>5 days ago</span>
+                  </div>
+
+                  <div class="tracking-id">
+                    <i class="fa-solid fa-truck"></i>
+                    <span> TRK67898284</span>
+                  </div>
+                </div>
+
+                <div class="right-footer">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-card">
+              <div class="card-body">
+                <div class="left-card-info">
+                  <div class="icon-mid">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </div>
+
+                  <div class="order-info">
+                    <div class="order-id">
+                      <h3 class="oid">Order ID: #12347</h3>
+                      <div class="shipping-status canc">
+                        <i class="fa-solid fa-clock cancelled"></i>
+                        <span class="cancelled"> Cancelled </span>
+                      </div>
+                    </div>
+                    <div class="buyer-info">
+                      <p class="name">Name: Olamide Sandra</p>
+                      <p class="email">Email: olamide.sandra@example.com</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="right-card-info">
+                  <div class="order-amount">
+                    <h3>$220.00</h3>
+                    <p><i class="fa-solid fa-cancel"></i></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="left-footer">
+                  <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>4 days ago</span>
+                  </div>
+
+                  <div class="tracking-id">
+                    <!-- <i class="fa-solid fa-truck"></i>
+                    <span> TRK67873284</span> -->
+                  </div>
+                </div>
+
+                <div class="right-footer">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-card">
+              <div class="card-body">
+                <div class="left-card-info">
+                  <div class="icon-mid">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                  </div>
+
+                  <div class="order-info">
+                    <div class="order-id">
+                      <h3 class="oid">Order ID: #12348</h3>
+                      <div class="shipping-status">
+                        <i class="fa-solid fa-clock"></i>
+                        <span> Shipped </span>
+                      </div>
+                    </div>
+                    <div class="buyer-info">
+                      <p class="name">Name: Paul Rodriguez</p>
+                      <p class="email">Email: paul.rodriguez@example.com</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="right-card-info">
+                  <div class="order-amount">
+                    <h3>$150.00</h3>
+                    <p>Paid</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="left-footer">
+                  <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>5 days ago</span>
+                  </div>
+
+                  <div class="tracking-id">
+                    <i class="fa-solid fa-truck"></i>
+                    <span> TRK69877284</span>
+                  </div>
+                </div>
+
+                <div class="right-footer">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Order details section -->
+        <div class="order-details-section-container">
+          <div class="order-details-section">
+            <div class="order-detail-title">
+              <h3>Order Detail</h3>
+              <div class="detail-id">
+                <p>Order ID: #12345</p>
+                <div class="status">Delivered</div>
+              </div>
+            </div>
+
+            <div class="customer-information">
+              <h3>Customer Information</h3>
+              <div class="cmd">
+                <div class="aj"><p>JD</p></div>
+                <div>
+                  <p class="p1">John Doe</p>
+                  <p class="p2">customer</p>
+                </div>
+              </div>
+              <div class="contact">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <p class="p2">Email:</p>
+                  <p class="p1">alice.johnson@example.com</p>
+                </div>
+              </div>
+              <div class="contact">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <p class="p2">Phone:</p>
+                  <p class="p1">+1 (555) 123-4567</p>
+                </div>
+              </div>
+              <div class="contact">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <p class="p2">Shipping Address:</p>
+                  <p class="p1">123 Main Street, Apt 4B, New York, NY 10001</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-items">
+              <h3>Order Items</h3>
+
+              <div class="item-one">
+                <div class="item-name">
+                  <i class="fa-solid fa-box"></i>
+                  <div>
+                    <p class="p1">Wireless Headphone</p>
+                    <p class="p2">Qty: 1</p>
+                  </div>
+                </div>
+                <p class="p3">$100.00</p>
+              </div>
+              <div class="item-one">
+                <div class="item-name">
+                  <i class="fa-solid fa-box"></i>
+                  <div>
+                    <p class="p1">USB-C Charging Cable</p>
+                    <p class="p2">Qty: 2</p>
+                  </div>
+                </div>
+                <p class="p3">$150.00</p>
+              </div>
+            </div>
+
+            <div class="Total-amount">
+              <p class="p1">Total</p>
+
+              <p class="p3">$250.00</p>
+            </div>
+
+            <div class="Total-amount">
+              <div>
+                <p class="p2">Tracking ID:</p>
+                <p class="p1">TRK69877284</p>
+              </div>
+              <div class="copied">
+                <p>Copy</p>
+              </div>
+            </div>
+            <div class="action-buttons">
+              <button class="btn b1">Print Invoice</button>
+              <button class="btn b2">Send Mail</button>
+              <button class="btn b3">Cancel Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
